@@ -1,14 +1,14 @@
 {
-  "latest_version": "3.14.1",
-  "build_number": 14,
+  "latest_version": "3.15.1",
+  "build_number": 15,
   "min_supported_build": 8,
   "force_update": true,
 
-  "apk_url": "https://github.com/networkeye1-dev/AppnetReleaseApp/releases/download/3.14.1/tmtrak.apk",
+  "apk_url": "https://github.com/networkeye1-dev/AppnetReleaseApp/releases/download/3.15.1/tmtrak.apk",
   "windows_exe_url": "https://github.com/networkeye1-dev/AppnetReleaseApp/releases/new/Bynoq.exe",
 
-  "apk_sha256": "1bfa590335ac4e2fca62d553b2b680361a4b521e33089ad70fcf2f988d67ca13",
-  "sha256": "1bfa590335ac4e2fca62d553b2b680361a4b521e33089ad70fcf2f988d67ca13",
+  "apk_sha256": "cfeee637c7cbc6e638cb76595499c3746ba4656bdc21d90b42b855f14518290f",
+  "sha256": "cfeee637c7cbc6e638cb76595499c3746ba4656bdc21d90b42b855f14518290f",
   "windows_sha256": "adf9d6a0d4ab1679da2677dda3271d95e8d937ac8012671f4d9de5d2e4d29a71"
 }
 
